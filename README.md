@@ -126,6 +126,14 @@ Ahí entendí que quería aprender a hacer que los cambios **se queden**. Hoy so
       <br/><sub><a href="https://www.maltahomestay.com.uy">maltahomestay.com.uy</a></sub>
     </td>
   </tr>
+  <tr>
+    <td align="center" width="50%" valign="top">
+      <a href="https://garciahierroymadera.com"><img src="assets/garcia-tarjeta.webp" alt="García Steel &amp; Wood" width="100%"/></a>
+      <br/><strong>García Steel &amp; Wood</strong><br/><sub>Muebles, pérgolas y portones en hierro y madera · en construcción</sub>
+      <br/><sub><a href="https://garciahierroymadera.com">garciahierroymadera.com</a></sub>
+    </td>
+    <td align="center" width="50%" valign="top"></td>
+  </tr>
 </table>
 
 <br/>
